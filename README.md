@@ -17,7 +17,7 @@ Java | Spring Boot | HTML | CSS | JavaScript | MySQL | Building Full Stack Proje
 
 - 📫 Reach me: shamwayal7@gmail.com
 
-  "Learn. Build. Grow."
+  "Learn.Build.Grow."
 
 💻 Tech Stack-
 
