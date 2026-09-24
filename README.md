@@ -29,7 +29,7 @@ Java | Spring Boot | HTML | CSS | JavaScript | MySQL | Building Full Stack Proje
 🧑‍💻 Git
 🐙 GitHub
 💻 VS Code
-🪟 Windows.
+🪟 Windows
 
 
  ## 🛠️ Tools & Technologies
