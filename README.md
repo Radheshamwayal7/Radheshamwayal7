@@ -1,59 +1,35 @@
-# 👋 Hi, I'm Radheshyam Wayal.
+# Hi, I'm Radheshyam Wayal 👋
 
-Welcome to my GitHub! I'm a passionate Aspiring Java Full Stack developer and a BCA student who enjoys building projects, learning new technologies, and improving my problem-solving skills. I'm currently exploring Java, Data Structures & Algorithms (DSA), Git & GitHub, and Full Stack Development.
+I'm a BCA student and aspiring Java Full Stack Developer interested in building practical applications and solving problems through code.
 
-I'm always eager to learn, create, and grow as a developer. Feel free to explore my repositories and follow my journey!!
+I enjoy learning new technologies, experimenting with ideas, and turning what I learn into projects. My current focus is on Java development and modern full-stack technologies.
 
----
+## 🚀 Technologies & Tools
 
-Java | Spring Boot | HTML | CSS | JavaScript | MySQL | Building Full Stack Projects | Java Full Stack Developer
+\<p align="left">   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" /> \</p>
 
+## 🎯 Currently Focusing On
 
-* 🎓 Pursuing a Bachelor's degree in Computer Applications (BCA).
-* ☕ Focused on learning Java, Data Structures & Algorithms (DSA), SQL, Git, GitHub, and Web Development.
-* 💻 Passionate about building projects that strengthen my programming and problem-solving skills.
-* 🚀 Always exploring new technologies and continuously improving as a developer.
-* 🎯 Working towards becoming a professional Java Developer by building real-world applications and writing clean, efficient code.
+- Strengthening Java and Object-Oriented Programming concepts.
+- Practising Data Structures and Algorithms.
+- Learning Spring Boot and React.
+- Working with databases and REST APIs.
+- Building projects and improving problem-solving skills.
 
-- 📫 Reach me: shamwayal7@gmail.com
+## 📌 A Little About Me
 
-  "Learn.Build.Grow."
+- 🎓 BCA student.
+- 💻 Interested in Java and Full Stack Development.
+- 🛠️ Learn by building and experimenting with projects.
+- 🌱 Always open to learning, collaboration, and new opportunities.
 
-💻 Tech Stack-
+## 📫 Connect With Me
 
-☕ Java
-🌐 HTML
-🎨 CSS
-🐘 PostgreSQL
-🐬 MySQL
-🧑‍💻 Git
-🐙 GitHub
-💻 VS Code
-🪟 Windows
-
-
- ## 🛠️ Tools & Technologies
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-</p>
-
-
- 📫 Connect With Me
-
-- 📧 Email: **shamwayal7@gmail.com**
-- 🐙 GitHub: **github.com/Radheshamwayal7**
-- 💼 LinkedIn: **www.linkedin.com/in/radheshyam-wayal-203ab3416**
-- 📸 Instagram: **https://www.instagram.com/___sham.68/**
+- **Email:** [shamwayal7@gmail.com](mailto\:shamwayal7@gmail.com)
+- **GitHub:** [Radheshamwayal7](https://github.com/Radheshamwayal7)
+- **LinkedIn:** [Radheshyam Wayal](https://www.linkedin.com/in/radheshyam-wayal-203ab3416/)
+- **Instagram:** [@\_\_\_sham.68](https://www.instagram.com/___sham.68/)
 
 ---
 
-⚡ Consistency beats talent when talent doesn't keep coding.
+*Learn. Build. Grow.*
