@@ -1,6 +1,6 @@
 # Hi, I'm Radheshyam Wayal 👋
 
-I'm a BCA student and aspiring Java Developer interested in building practical applications and solving problems through code.
+I'm a BCA student and Java Developer interested in building practical applications and solving problems through code.
 
 I enjoy learning new technologies, experimenting with ideas, and turning what I learn into projects. My current focus is on Java development and modern full-stack technologies.
 
