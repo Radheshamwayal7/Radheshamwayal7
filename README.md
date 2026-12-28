@@ -24,7 +24,7 @@ I enjoy learning new technologies, experimenting with ideas, and turning what I 
 ## 🎯 Currently Focusing On
 
 - Strengthening Java and Object-Oriented Programming concepts.
-- Practising Data Structures and Algorithms.
+- Practising And Exploring New Technologies
 - Learning Spring Boot and React.
 - Working with databases and REST APIs.
 - Building projects and improving problem-solving skills.
